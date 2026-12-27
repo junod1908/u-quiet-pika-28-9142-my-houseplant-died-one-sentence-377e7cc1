@@ -2,7 +2,7 @@
 # Drowned in Hospitality — audited pick, see README.
 import os
 
-LINE = "Your neighbour couldn't work the key, so he watered me through the letterbox and called it room service; I drowned in hospitality."
+LINE = "You left a sticky note calling me 'the easy one'; your neighbour couldn't work the key, watered me through the letterbox, and called it room service—I drowned in hospitality."
 LIMIT = 200
 
 
